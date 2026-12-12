@@ -1,0 +1,6 @@
+streamlit
+psutil
+google-genai
+requests
+pandas
+python-dotenv
